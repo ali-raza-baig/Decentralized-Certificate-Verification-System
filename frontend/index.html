@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Simulation</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Arial', sans-serif;
+        }
+    </style>
+
+    <script type="importmap">
+        {
+        "imports": {
+            "ethers": "https://cdnjs.cloudflare.com/ajax/libs/ethers/6.15.0/ethers.js"
+          }
+    }
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script type="module" src="./script.js"></script>
+</head>
+
+
+<body class="bg-gray-300">
+
+    <header>
+        <nav class="py-4 flex items-center justify-center bg-gray-50">
+            <ul class="flex items-center gap-4">
+                <li>
+                    <a href="index.html"> Verify Certificate</a>
+                </li>
+                <li>
+                    <a href="issue-certificate.html"> Issue certificate</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="my-10 mx-2 md:mx-6 bg-gray-100 p-6 rounded-lg">
+        <div>
+            <h1 class="text-lg font-semibold">Enter Certificate Verification Number</h1>
+            <input type="text" name="" id="verify-id" class="w-full mt-2 p-2 rounded-xl"
+                placeholder="write your Verification id">
+            <button id="verify-btn"
+                class="w-full  p-2 my-2 mt-6 rounded-lg text-black text-lg font-medium bg-gray-300">Check
+                Certificate</button>
+        </div>
+    </div>
+    <div id="verify-dtl" class="my-10 mx-2 md:mx-6 bg-gray-100 p-6 rounded-lg h-40">
+        <!-- <div class="flex items-center justify-center"> -->
+        <h1 class="text-center text-lg font-semibold">No Data found</h1>
+        <!-- </div> -->
+    </div>
+
+</body>
+
+</html>
