@@ -1,7 +1,7 @@
 import { ethers, BrowserProvider } from 'ethers';
 
 let provider, signer, contract;
-const contractAddress = '0x4b4A287C495F91cD4671f8c4FdB3E0DaA5Af8c9c'
+const contractAddress = '0xeee8644631c9759b0A443908284Ae9EdD1D15C1a'
 
 async function loadWallet() {
     if (!window.ethereum) {
@@ -16,7 +16,7 @@ async function loadWallet() {
     provider = new BrowserProvider(window.ethereum);
     signer = await provider.getSigner();
 
-    const artifacts = await fetch('../build/contracts/VerifyContract.json')
+    const artifacts = await fetch('./VerifyContract.json')
         .then(res => res.json());
 
     contract = new ethers.Contract(
